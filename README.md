@@ -14,3 +14,6 @@ Functional Requirement
 Non-Functional requirements
 - It should be well coded such that I can add features like contrast, brightness
 - Scalable, available 99.9%
+
+Tech
+- Java,JavaFX (Canvas,Graphic Context)
